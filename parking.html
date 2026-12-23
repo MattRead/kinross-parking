@@ -106,7 +106,7 @@
                 let params = new URLSearchParams(document.location.search);
                 document.getElementById("client-code").value = params.get("client-code");
                 document.getElementById("plate").value = params.get("plate");
-                document.onload = document.getElementById("client").innerHTML = params.get("client-code");
+                document.onload = document.getElementById("client").innerHTML = "Client " + params.get("client-code");
         </script>
 </body>
 </html>
