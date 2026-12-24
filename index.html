@@ -7,6 +7,21 @@
     <title>Kinross Parking Registration</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+    <style>
+      body {
+        isolation: isolate;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: url("favicon.png") center / min(70vw, 520px) no-repeat;
+        opacity: 0.06;
+      }
+    </style>
   </head>
   <body lang="en-US">
     <main>

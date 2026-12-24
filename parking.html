@@ -6,6 +6,21 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <title>Kinross Parking Registration</title>
     <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+    <style>
+      body {
+        isolation: isolate;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: url("favicon.png") center / min(70vw, 520px) no-repeat;
+        opacity: 0.06;
+      }
+    </style>
   </head>
   <body lang="en-US">
     <main>
